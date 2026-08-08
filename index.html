@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slots &amp; Slaughter — Links</title>
+<meta name="description" content="A card game that runs on a slot machine. Roguelike deck-builder with dark humour. Wishlist on Steam, watch the trailer, join the Discord.">
+<meta name="theme-color" content="#0C0E11">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Slots & Slaughter — Links">
+<meta property="og:description" content="A card game that runs on a slot machine. Roguelike deck-builder with dark humour.">
+<meta property="og:image" content="https://indieformer.com/images/slots-slaughter/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@SlotSlaughter">
+<meta name="twitter:title" content="Slots & Slaughter — Links">
+<meta name="twitter:description" content="A card game that runs on a slot machine. Roguelike deck-builder with dark humour.">
+<meta name="twitter:image" content="https://indieformer.com/images/slots-slaughter/og.jpg">
+
+<link rel="icon" type="image/png" href="logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --void:#0C0E11; --void-mid:#14171C; --void-lite:#1D2127; --void-lighter:#282D35;
+    --blood:#D5342A; --blood-bright:#F35A4B; --gold:#E3AE3F; --gold-bright:#FFC95E; --gold-dim:#A6802F;
+    --steel:#6FA0BE; --steel-bright:#93C0DC; --ash:#AEC1CE;
+    --bone:#ECF1F4; --text:#ECF1F4; --text-secondary:#A8B4BE;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:var(--void);color:var(--text);font-family:'Sora',system-ui,-apple-system,Arial,sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+
+  .bg{position:fixed;inset:0;background:url('hero-bg.jpg') center 28%/cover no-repeat;filter:brightness(0.6) saturate(1.05);z-index:0;will-change:transform;}
+  .bg-overlay{position:fixed;inset:0;background:linear-gradient(to bottom,rgba(12,14,17,0.55) 0%,rgba(12,14,17,0.35) 34%,var(--void) 100%);z-index:1;pointer-events:none;}
+
+  .container{max-width:480px;margin:0 auto;padding:64px 24px;position:relative;z-index:2;}
+
+  .hero{text-align:center;margin-bottom:40px;will-change:transform;}
+  .hero-logo{display:block;margin:0 auto;width:100%;max-width:340px;height:auto;
+    filter:drop-shadow(0 12px 40px rgba(0,0,0,0.7)) drop-shadow(0 0 22px rgba(243,90,75,0.2));
+    animation:float 7s ease-in-out infinite;}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  .hero-handle{font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:0.16em;text-transform:uppercase;color:#FFF;margin-top:16px;font-weight:600;text-shadow:0 2px 6px rgba(0,0,0,0.85);}
+  .hero-tagline{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:0.06em;font-size:13px;color:var(--steel-bright);margin-top:8px;font-weight:500;text-shadow:0 2px 6px rgba(0,0,0,0.85);}
+
+  .section{margin-bottom:30px;}
+  .section-label{font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:16px;letter-spacing:0.14em;color:#FFF;text-align:center;display:block;margin-bottom:16px;font-weight:600;text-shadow:0 2px 8px rgba(0,0,0,0.95);}
+  .section-label::before,.section-label::after{content:'◆';color:var(--blood);margin:0 12px;font-size:9px;vertical-align:3px;opacity:0.9;}
+
+  .link{display:flex;align-items:center;gap:14px;padding:16px 20px;margin-bottom:11px;border-radius:8px;
+    background:rgba(20,23,28,0.8);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(147,192,220,0.14);color:var(--text);text-decoration:none;font-weight:500;font-size:15px;
+    transition:transform 0.2s,border-color 0.2s,background 0.2s,box-shadow 0.2s;}
+  .link:hover{border-color:rgba(255,201,94,0.5);background:rgba(29,33,39,0.94);transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,0.5);}
+  .link-icon{font-size:22px;flex-shrink:0;width:32px;height:32px;display:flex;align-items:center;justify-content:center;}
+  .link-content{flex:1;display:flex;flex-direction:column;min-width:0;}
+  .link-title{font-weight:600;font-size:15px;color:var(--text);line-height:1.25;}
+  .link-sub{font-size:12px;color:var(--text-secondary);margin-top:2px;line-height:1.3;}
+  .link-arrow{color:var(--gold);font-size:18px;opacity:0.55;transition:transform 0.2s,opacity 0.2s;flex-shrink:0;}
+  .link:hover .link-arrow{opacity:1;transform:translateX(4px);}
+
+  .link-primary{background:linear-gradient(135deg,var(--gold) 0%,var(--gold-bright) 100%);border-color:rgba(255,201,94,0.5);box-shadow:0 6px 22px rgba(227,174,63,0.32);}
+  .link-primary .link-title{color:#160404;font-weight:700;}
+  .link-primary .link-sub{color:rgba(22,4,4,0.72);}
+  .link-primary .link-arrow{color:rgba(22,4,4,0.8);}
+  .link-primary:hover{background:linear-gradient(135deg,var(--gold-bright) 0%,var(--blood-bright) 100%);border-color:var(--blood-bright);box-shadow:0 12px 32px rgba(243,90,75,0.45);}
+  .link-primary:hover .link-title,.link-primary:hover .link-sub,.link-primary:hover .link-arrow{color:#FFF;}
+
+  .link-discord{background:linear-gradient(135deg,#4F3FBF 0%,#6957D4 100%);border-color:rgba(150,130,255,0.4);box-shadow:0 6px 22px rgba(79,63,191,0.32);}
+  .link-discord .link-title{color:#FFF;font-weight:700;}
+  .link-discord .link-sub{color:rgba(255,255,255,0.85);}
+  .link-discord .link-arrow{color:rgba(255,255,255,0.9);}
+  .link-discord .link-icon svg{fill:#FFF;}
+  .link-discord:hover{background:linear-gradient(135deg,#5B4BCF 0%,#7A68E5 100%);border-color:rgba(180,160,255,0.6);box-shadow:0 12px 32px rgba(105,87,212,0.45);}
+
+  .link-social .link-icon svg{width:22px;height:22px;fill:var(--ash);}
+  .link-social:hover .link-icon svg{fill:var(--gold-bright);}
+
+  .press{margin-top:52px;text-align:center;}
+  .press-link{display:inline-block;font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-secondary);text-decoration:none;border-bottom:1px dotted rgba(168,180,190,0.4);padding-bottom:2px;transition:color 0.2s,border-color 0.2s;}
+  .press-link:hover{color:var(--gold-bright);border-color:var(--gold-bright);}
+
+  .footer{text-align:center;margin-top:26px;font-size:11px;color:var(--text-secondary);opacity:0.6;letter-spacing:0.05em;}
+  .footer a{color:var(--text-secondary);text-decoration:none;border-bottom:1px solid rgba(168,180,190,0.25);}
+  .footer a:hover{color:var(--gold-bright);}
+
+  .fade-in{opacity:0;transform:translateY(14px);animation:fadeIn 0.7s cubic-bezier(0.2,0.7,0.2,1) forwards;}
+  @keyframes fadeIn{to{opacity:1;transform:translateY(0);}}
+  .stagger>*:nth-child(1){animation-delay:0.05s;}
+  .stagger>*:nth-child(2){animation-delay:0.12s;}
+  .stagger>*:nth-child(3){animation-delay:0.19s;}
+  .stagger>*:nth-child(4){animation-delay:0.26s;}
+  .stagger>*:nth-child(5){animation-delay:0.33s;}
+  .stagger>*:nth-child(6){animation-delay:0.40s;}
+
+  @media (max-width:420px){
+    .container{padding:44px 18px 48px;}
+    .hero-logo{max-width:280px;}
+    .link{padding:14px 16px;gap:12px;}
+    .section-label{font-size:14px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .hero-logo{animation:none;}
+    .fade-in{animation:none;opacity:1;transform:none;}
+  }
+</style>
+</head>
+<body>
+  <div class="bg" id="bg"></div>
+  <div class="bg-overlay"></div>
+
+  <div class="container">
+
+    <div class="hero fade-in" id="hero">
+      <img class="hero-logo" src="logo.png" alt="Slots & Slaughter">
+      <div class="hero-handle">@SlotSlaughter</div>
+      <p class="hero-tagline">Roguelike deck-builder · Dark humour</p>
+    </div>
+
+    <!-- ── PLAY ── -->
+    <div class="section stagger">
+      <span class="section-label fade-in">play</span>
+
+      <a class="link link-primary fade-in" href="https://store.steampowered.com/app/4504900/Slots__Slaughter/" target="_blank" rel="noopener">
+        <span class="link-icon">⭐</span>
+        <div class="link-content">
+          <span class="link-title">Wishlist on Steam</span>
+          <span class="link-sub">Coming soon · help the gladiator gear up</span>
+        </div>
+        <span class="link-arrow">→</span>
+      </a>
+
+      <a class="link fade-in" href="https://www.youtube.com/watch?v=uvk66cGkHoM" target="_blank" rel="noopener">
+        <span class="link-icon">▶️</span>
+        <div class="link-content">
+          <span class="link-title">Watch the Trailer</span>
+          <span class="link-sub">A card game that runs on a slot machine</span>
+        </div>
+        <span class="link-arrow">→</span>
+      </a>
+    </div>
+
+    <!-- ── COMMUNITY ── -->
+    <div class="section stagger">
+      <span class="section-label fade-in">join the community</span>
+
+      <a class="link link-discord fade-in" href="https://discord.gg/3UUVNXey4V" target="_blank" rel="noopener">
+        <span class="link-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M19.27 5.33C17.94 4.71 16.5 4.26 15 4a.09.09 0 0 0-.07.03c-.18.33-.39.76-.53 1.09a16.09 16.09 0 0 0-4.8 0c-.14-.34-.35-.76-.54-1.09c-.01-.02-.04-.03-.07-.03c-1.5.26-2.93.71-4.27 1.33c-.01 0-.02.01-.03.02C2.07 9.46 1.32 13.46 1.69 17.41c0 .02.01.04.03.05a17.49 17.49 0 0 0 5.27 2.65c.03.01.06 0 .07-.02c.4-.55.76-1.13 1.07-1.74c.02-.04 0-.08-.04-.09c-.57-.22-1.11-.48-1.64-.78c-.04-.02-.04-.08-.01-.11c.11-.08.22-.17.33-.25c.02-.02.05-.02.07-.01c3.44 1.57 7.15 1.57 10.55 0c.02-.01.05-.01.07.01c.11.09.22.17.33.26c.04.03.04.09-.01.11c-.52.31-1.07.56-1.64.78c-.04.01-.05.06-.04.09c.32.61.68 1.19 1.07 1.74c.03.01.06.02.09.01a17.43 17.43 0 0 0 5.28-2.65c.02-.01.03-.03.03-.05c.44-4.57-.73-8.54-3.1-12.06c-.01-.01-.02-.02-.04-.02zM8.52 15c-1.03 0-1.89-.95-1.89-2.12c0-1.17.84-2.12 1.89-2.12c1.06 0 1.9.96 1.89 2.12c0 1.17-.84 2.12-1.89 2.12zm6.97 0c-1.03 0-1.89-.95-1.89-2.12c0-1.17.84-2.12 1.89-2.12c1.06 0 1.9.96 1.89 2.12c0 1.17-.83 2.12-1.89 2.12z"/></svg>
+        </span>
+        <div class="link-content">
+          <span class="link-title">Join the Discord</span>
+          <span class="link-sub">Dev chats, playtests, and the occasional bad beat</span>
+        </div>
+        <span class="link-arrow">→</span>
+      </a>
+
+      <a class="link link-social fade-in" href="https://x.com/SlotSlaughter" target="_blank" rel="noopener">
+        <span class="link-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26l8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231l5.451-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg></span>
+        <div class="link-content">
+          <span class="link-title">X (Twitter)</span>
+          <span class="link-sub">@SlotSlaughter</span>
+        </div>
+        <span class="link-arrow">→</span>
+      </a>
+
+      <a class="link link-social fade-in" href="https://bsky.app/profile/slots.indieformer.com" target="_blank" rel="noopener">
+        <span class="link-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565C.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479c.815 2.736 3.713 3.66 6.383 3.364c.136-.02.275-.039.415-.056c-.138.022-.276.04-.415.056c-3.912.58-7.387 2.005-2.83 7.078c5.013 5.19 6.87-1.113 7.823-4.308c.953 3.195 2.05 9.271 7.733 4.308c4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056c2.67.297 5.568-.628 6.383-3.364C23.622 9.418 24 4.458 24 3.768c0-.69-.139-1.861-.902-2.203c-.659-.299-1.664-.621-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8z"/></svg></span>
+        <div class="link-content">
+          <span class="link-title">Bluesky</span>
+          <span class="link-sub">@slots.indieformer.com</span>
+        </div>
+        <span class="link-arrow">→</span>
+      </a>
+
+      <a class="link link-social fade-in" href="https://www.threads.com/@slotsslaughter" target="_blank" rel="noopener">
+        <span class="link-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098c1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015c-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164c1.43 1.783 3.631 2.698 6.54 2.717c2.623-.02 4.358-.631 5.8-2.045c1.647-1.613 1.618-3.593 1.09-4.798c-.31-.71-.873-1.3-1.634-1.75c-.192 1.352-.622 2.446-1.284 3.272c-.886 1.102-2.14 1.704-3.73 1.79c-1.202.065-2.361-.218-3.259-.801c-1.063-.689-1.685-1.74-1.752-2.964c-.065-1.19.408-2.285 1.33-3.082c.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.74-1.757c-.5-.586-1.27-.883-2.29-.89h-.029c-.821 0-1.934.224-2.645 1.281l-1.689-1.136c.951-1.418 2.501-2.197 4.334-2.197h.043c3.064.019 4.89 1.875 5.071 5.234q.1.046.197.094c1.387.65 2.402 1.638 2.937 2.86c.745 1.7.814 4.476-1.451 6.694c-1.738 1.7-3.84 2.466-6.875 2.487Zm1.247-13.834c-.247 0-.495.008-.747.021c-1.844.106-2.985.95-2.916 2.21c.064 1.193 1.395 1.78 2.674 1.71c1.184-.064 2.708-.516 2.95-3.516a10.96 10.96 0 0 0-1.961-.425Z"/></svg></span>
+        <div class="link-content">
+          <span class="link-title">Threads</span>
+          <span class="link-sub">@slotsslaughter</span>
+        </div>
+        <span class="link-arrow">→</span>
+      </a>
+    </div>
+
+    <div class="press fade-in">
+      <a class="press-link" href="https://indieformer.com/slots-slaughter/presskit/" target="_blank" rel="noopener">Press Kit</a>
+    </div>
+
+    <div class="footer fade-in">
+      Made by Laser Castle · Published by
+      <a href="https://www.indieformer.com" target="_blank" rel="noopener">Indieformer</a>
+    </div>
+
+  </div>
+
+  <script>
+    (function(){
+      var hero=document.getElementById('hero'),bg=document.getElementById('bg');
+      if(!hero||!bg)return;var ticking=false;
+      function onScroll(){if(!ticking){window.requestAnimationFrame(function(){
+        var y=window.scrollY||window.pageYOffset;
+        hero.style.transform='translateY('+(y*-0.18)+'px)';
+        bg.style.transform='scale('+(1+Math.min(y,600)*0.00012)+')';
+        ticking=false;});ticking=true;}}
+      if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){window.addEventListener('scroll',onScroll,{passive:true});}
+    })();
+  </script>
+</body>
+</html>
